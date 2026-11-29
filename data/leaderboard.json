@@ -818076,6 +818076,76 @@
           "rank": 11
         }
       ]
+    },
+    {
+      "id": "arena:Niv8q07F",
+      "lichessId": "Niv8q07F",
+      "type": "arena",
+      "name": "LMAO Night 471 Team Battle",
+      "startAt": "2026-11-28T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/Niv8q07F",
+      "results": [
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 71,
+          "rank": 1
+        },
+        {
+          "playerId": "kipchoge71",
+          "username": "Kipchoge71",
+          "points": 61,
+          "rank": 2
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 57,
+          "rank": 3
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 39,
+          "rank": 4
+        },
+        {
+          "playerId": "dimmu_borgir_666",
+          "username": "Dimmu_Borgir_666",
+          "points": 27,
+          "rank": 5
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 11,
+          "rank": 6
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 8
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 9
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 0,
+          "rank": 10
+        }
+      ]
     }
   ],
   "unavailableTournamentIds": [
