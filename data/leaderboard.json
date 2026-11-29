@@ -818146,6 +818146,150 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "id": "arena:sJIle3K7",
+      "lichessId": "sJIle3K7",
+      "type": "arena",
+      "name": "LMAO Day 472 Team Battle",
+      "startAt": "2026-11-29T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/sJIle3K7",
+      "results": [
+        {
+          "playerId": "kipchoge71",
+          "username": "Kipchoge71",
+          "points": 148,
+          "rank": 1
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 52,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 46,
+          "rank": 3
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 39,
+          "rank": 4
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 27,
+          "rank": 5
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 10,
+          "rank": 6
+        },
+        {
+          "playerId": "papuchi43",
+          "username": "papuchi43",
+          "points": 5,
+          "rank": 7
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 5,
+          "rank": 8
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 3,
+          "rank": 9
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 3,
+          "rank": 10
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:1HGkpXQm",
+      "lichessId": "1HGkpXQm",
+      "type": "arena",
+      "name": "15+15-Sonntagnachmittag Team Battle",
+      "startAt": "2026-11-29T14:30:00.000Z",
+      "url": "https://lichess.org/tournament/1HGkpXQm",
+      "results": [
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:oRSqHSnn",
+      "lichessId": "oRSqHSnn",
+      "type": "arena",
+      "name": "Lichess Liga 10A Team Battle",
+      "startAt": "2026-11-29T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/oRSqHSnn",
+      "results": [
+        {
+          "playerId": "angriffsrochade",
+          "username": "Angriffsrochade",
+          "points": 19,
+          "rank": 1
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 18,
+          "rank": 2
+        },
+        {
+          "playerId": "udogol",
+          "username": "udogol",
+          "points": 15,
+          "rank": 3
+        },
+        {
+          "playerId": "lentopastel",
+          "username": "lentopastel",
+          "points": 6,
+          "rank": 4
+        },
+        {
+          "playerId": "latinop",
+          "username": "latinop",
+          "points": 2,
+          "rank": 5
+        },
+        {
+          "playerId": "ufo90",
+          "username": "ufo90",
+          "points": 0,
+          "rank": 6
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 0,
+          "rank": 7
+        }
+      ]
     }
   ],
   "unavailableTournamentIds": [
