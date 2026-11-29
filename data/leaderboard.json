@@ -818000,6 +818000,82 @@
           "rank": 3
         }
       ]
+    },
+    {
+      "id": "arena:SfQijyAv",
+      "lichessId": "SfQijyAv",
+      "type": "arena",
+      "name": "LMAO Day 471 Team Battle",
+      "startAt": "2026-11-28T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/SfQijyAv",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 169,
+          "rank": 1
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 138,
+          "rank": 2
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 36,
+          "rank": 3
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 18,
+          "rank": 4
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 14,
+          "rank": 5
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 11,
+          "rank": 8
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 10,
+          "rank": 9
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 2,
+          "rank": 11
+        }
+      ]
     }
   ],
   "unavailableTournamentIds": [
