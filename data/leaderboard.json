@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-11-30T15:46:22.343Z",
+  "updatedAt": "2026-12-01T06:09:06.642Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -818346,6 +818346,118 @@
           "username": "Farodriguez",
           "points": 0,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:8MwbvnnM",
+      "lichessId": "8MwbvnnM",
+      "type": "arena",
+      "name": "LMAO Day 473 Team Battle",
+      "startAt": "2026-11-30T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/8MwbvnnM",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 76,
+          "rank": 1
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 32,
+          "rank": 2
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 22,
+          "rank": 3
+        },
+        {
+          "playerId": "matojelic2494",
+          "username": "matojelic2494",
+          "points": 18,
+          "rank": 4
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 15,
+          "rank": 5
+        },
+        {
+          "playerId": "cazenga111",
+          "username": "Cazenga111",
+          "points": 13,
+          "rank": 6
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 9,
+          "rank": 8
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 8,
+          "rank": 9
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 8,
+          "rank": 10
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 7,
+          "rank": 11
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 2,
+          "rank": 13
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 2,
+          "rank": 14
+        },
+        {
+          "playerId": "halthapal",
+          "username": "HalThaPal",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 16
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 0,
+          "rank": 17
         }
       ]
     }
