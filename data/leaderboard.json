@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-01T06:09:06.642Z",
+  "updatedAt": "2026-12-02T03:05:22.790Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -818458,6 +818458,240 @@
           "username": "Thorpon66",
           "points": 0,
           "rank": 17
+        }
+      ]
+    },
+    {
+      "id": "arena:RC6AcnsP",
+      "lichessId": "RC6AcnsP",
+      "type": "arena",
+      "name": "LMAO Night 473 Team Battle",
+      "startAt": "2026-11-30T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/RC6AcnsP",
+      "results": [
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 36,
+          "rank": 1
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 28,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 11,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 4,
+          "rank": 4
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 2,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "arena:hVvt8UAZ",
+      "lichessId": "hVvt8UAZ",
+      "type": "arena",
+      "name": "LMAO Day 474 Team Battle",
+      "startAt": "2026-12-01T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/hVvt8UAZ",
+      "results": [
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 34,
+          "rank": 1
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 30,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 29,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 26,
+          "rank": 4
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 24,
+          "rank": 5
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 15,
+          "rank": 6
+        },
+        {
+          "playerId": "nahulemetengene",
+          "username": "nahulemetengene",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 8,
+          "rank": 9
+        },
+        {
+          "playerId": "gerard0705",
+          "username": "Gerard0705",
+          "points": 6,
+          "rank": 10
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 4,
+          "rank": 11
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "spiidimonsteri",
+          "username": "Spiidimonsteri",
+          "points": 2,
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:YeDmPwrr",
+      "lichessId": "YeDmPwrr",
+      "type": "arena",
+      "name": "308-й Марафон стенка на стенку Team Battle",
+      "startAt": "2026-12-01T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/YeDmPwrr",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 59,
+          "rank": 1
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 44,
+          "rank": 2
+        },
+        {
+          "playerId": "fanradu77",
+          "username": "fanradu77",
+          "points": 24,
+          "rank": 3
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 18,
+          "rank": 4
+        },
+        {
+          "playerId": "claudio81",
+          "username": "Claudio81",
+          "points": 12,
+          "rank": 5
+        },
+        {
+          "playerId": "zopenkahuer",
+          "username": "zopenkahuer",
+          "points": 10,
+          "rank": 6
+        },
+        {
+          "playerId": "blitz_40",
+          "username": "Blitz_40",
+          "points": 6,
+          "rank": 7
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 4,
+          "rank": 8
+        },
+        {
+          "playerId": "miguelosky_pro",
+          "username": "Miguelosky_Pro",
+          "points": 3,
+          "rank": 9
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "zb_g",
+          "username": "ZB_G",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "kivanc_hasan2",
+          "username": "kivanc_hasan2",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "akacso",
+          "username": "AKacso",
+          "points": 1,
+          "rank": 13
+        },
+        {
+          "playerId": "tendycanalleo",
+          "username": "TendyCanalleo",
+          "points": 1,
+          "rank": 14
+        },
+        {
+          "playerId": "lebohang-mphela",
+          "username": "LEBOHANG-MPHELA",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "fideoschirimbolescos",
+          "username": "FideosChirimbolescos",
+          "points": 0,
+          "rank": 16
         }
       ]
     }
