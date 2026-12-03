@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-02T03:05:22.790Z",
+  "updatedAt": "2026-12-03T01:59:36.960Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -818692,6 +818692,180 @@
           "username": "FideosChirimbolescos",
           "points": 0,
           "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "arena:nMU2cMnX",
+      "lichessId": "nMU2cMnX",
+      "type": "arena",
+      "name": "LMAO Night 474 Team Battle",
+      "startAt": "2026-12-01T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/nMU2cMnX",
+      "results": [
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 41,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 39,
+          "rank": 2
+        },
+        {
+          "playerId": "ahmat1998",
+          "username": "ahmat1998",
+          "points": 12,
+          "rank": 3
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 5,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 5,
+          "rank": 5
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 3,
+          "rank": 6
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "playerId": "healer69",
+          "username": "healer69",
+          "points": 0,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:OANWWFPi",
+      "lichessId": "OANWWFPi",
+      "type": "arena",
+      "name": "LMAO Day 475 Team Battle",
+      "startAt": "2026-12-02T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/OANWWFPi",
+      "results": [
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 74,
+          "rank": 1
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 45,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 37,
+          "rank": 3
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 34,
+          "rank": 4
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 27,
+          "rank": 5
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 12,
+          "rank": 6
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 10,
+          "rank": 7
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 4,
+          "rank": 8
+        },
+        {
+          "playerId": "allesgehtzubruch",
+          "username": "allesgehtzubruch",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "imnotahacker",
+          "username": "imnotahacker",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "jorgefg",
+          "username": "JorgeFG",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "arena:r1UwQ25V",
+      "lichessId": "r1UwQ25V",
+      "type": "arena",
+      "name": "Lichess Bullet League 56A Team Battle",
+      "startAt": "2026-12-02T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/r1UwQ25V",
+      "results": [
+        {
+          "playerId": "buba-gilan",
+          "username": "BuBa-Gilan",
+          "points": 58,
+          "rank": 1
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 56,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 33,
+          "rank": 3
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 4
         }
       ]
     }
