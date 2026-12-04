@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-04T13:45:52.360Z",
+  "updatedAt": "2026-12-04T21:40:06.476Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819174,6 +819174,146 @@
           "username": "LUCIFERMORNIGSTAR666",
           "points": 0,
           "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "arena:VEOzxtcV",
+      "lichessId": "VEOzxtcV",
+      "type": "arena",
+      "name": "LMAO Day 477 Team Battle",
+      "startAt": "2026-12-04T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/VEOzxtcV",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 135,
+          "rank": 1
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 129,
+          "rank": 2
+        },
+        {
+          "playerId": "danny_1",
+          "username": "danny_1",
+          "points": 45,
+          "rank": 3
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 40,
+          "rank": 4
+        },
+        {
+          "playerId": "cazenga111",
+          "username": "Cazenga111",
+          "points": 37,
+          "rank": 5
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 26,
+          "rank": 6
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "caramel123",
+          "username": "Caramel123",
+          "points": 11,
+          "rank": 8
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 11,
+          "rank": 9
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 8,
+          "rank": 10
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 8,
+          "rank": 11
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 6,
+          "rank": 12
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 5,
+          "rank": 13
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 2,
+          "rank": 14
+        },
+        {
+          "playerId": "allesgehtzubruch",
+          "username": "allesgehtzubruch",
+          "points": 2,
+          "rank": 15
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 2,
+          "rank": 16
+        },
+        {
+          "playerId": "fanradu77",
+          "username": "fanradu77",
+          "points": 0,
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "id": "arena:1NXIOjiG",
+      "lichessId": "1NXIOjiG",
+      "type": "arena",
+      "name": "103rd Bullet Chess Master Team Battle",
+      "startAt": "2026-12-04T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/1NXIOjiG",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 72,
+          "rank": 1
+        },
+        {
+          "playerId": "munster1",
+          "username": "munster1",
+          "points": 2,
+          "rank": 2
+        },
+        {
+          "playerId": "lebohang-mphela",
+          "username": "LEBOHANG-MPHELA",
+          "points": 0,
+          "rank": 3
         }
       ]
     }
