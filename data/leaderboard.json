@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-04T03:00:00.208Z",
+  "updatedAt": "2026-12-04T13:45:52.360Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819022,6 +819022,40 @@
       ]
     },
     {
+      "id": "arena:bu0FjuHO",
+      "lichessId": "bu0FjuHO",
+      "type": "arena",
+      "name": "GP Chess Night Team Battle",
+      "startAt": "2026-12-03T16:30:00.000Z",
+      "url": "https://lichess.org/tournament/bu0FjuHO",
+      "results": [
+        {
+          "playerId": "ajaxi",
+          "username": "ajaxi",
+          "points": 28,
+          "rank": 1
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 14,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 10,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 0,
+          "rank": 4
+        }
+      ]
+    },
+    {
       "id": "arena:jt2tkRQf",
       "lichessId": "jt2tkRQf",
       "type": "arena",
@@ -819088,6 +819122,58 @@
           "username": "blablebli74",
           "points": 0,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:6anuKGFf",
+      "lichessId": "6anuKGFf",
+      "type": "arena",
+      "name": "LMAO Night 476 Team Battle",
+      "startAt": "2026-12-03T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/6anuKGFf",
+      "results": [
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 34,
+          "rank": 1
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 25,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 24,
+          "rank": 3
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 12,
+          "rank": 4
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 12,
+          "rank": 5
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 6,
+          "rank": 6
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 0,
+          "rank": 7
         }
       ]
     }
