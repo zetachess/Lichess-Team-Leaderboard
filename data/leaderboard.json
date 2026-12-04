@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-03T01:59:36.960Z",
+  "updatedAt": "2026-12-04T03:00:00.208Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -818866,6 +818866,228 @@
           "username": "ajedrezconzeta",
           "points": 0,
           "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "arena:pFNkxvLI",
+      "lichessId": "pFNkxvLI",
+      "type": "arena",
+      "name": "LMAO Night 475 Team Battle",
+      "startAt": "2026-12-02T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/pFNkxvLI",
+      "results": [
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 30,
+          "rank": 1
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 11,
+          "rank": 2
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 4,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 2,
+          "rank": 4
+        },
+        {
+          "playerId": "imnotahacker",
+          "username": "imnotahacker",
+          "points": 0,
+          "rank": 5
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "arena:CkJgRFga",
+      "lichessId": "CkJgRFga",
+      "type": "arena",
+      "name": "LMAO Day 476 Team Battle",
+      "startAt": "2026-12-03T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/CkJgRFga",
+      "results": [
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 44,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 43,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 26,
+          "rank": 3
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 24,
+          "rank": 4
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 14,
+          "rank": 5
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 12,
+          "rank": 6
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 9,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 8,
+          "rank": 9
+        },
+        {
+          "playerId": "cloud08",
+          "username": "Cloud08",
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 4,
+          "rank": 11
+        },
+        {
+          "playerId": "gerard0705",
+          "username": "Gerard0705",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 2,
+          "rank": 13
+        },
+        {
+          "playerId": "davidateca",
+          "username": "Davidateca",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "imnotahacker",
+          "username": "imnotahacker",
+          "points": 0,
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "arena:jt2tkRQf",
+      "lichessId": "jt2tkRQf",
+      "type": "arena",
+      "name": "Lichess Liga 9C Team Battle",
+      "startAt": "2026-12-03T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/jt2tkRQf",
+      "results": [
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 28,
+          "rank": 1
+        },
+        {
+          "playerId": "braziljr1",
+          "username": "Braziljr1",
+          "points": 27,
+          "rank": 2
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 24,
+          "rank": 3
+        },
+        {
+          "playerId": "miguelgcortes",
+          "username": "miguelgcortes",
+          "points": 19,
+          "rank": 4
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 15,
+          "rank": 5
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 5,
+          "rank": 8
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 9
+        },
+        {
+          "playerId": "blablebli74",
+          "username": "blablebli74",
+          "points": 0,
+          "rank": 10
         }
       ]
     }
