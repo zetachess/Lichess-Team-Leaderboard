@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-05T03:04:54.453Z",
+  "updatedAt": "2026-12-05T11:45:02.209Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819314,6 +819314,64 @@
           "username": "LEBOHANG-MPHELA",
           "points": 0,
           "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "arena:rc1DiKAY",
+      "lichessId": "rc1DiKAY",
+      "type": "arena",
+      "name": "LMAO Night 477 Team Battle",
+      "startAt": "2026-12-04T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/rc1DiKAY",
+      "results": [
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 36,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 25,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 21,
+          "rank": 3
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 11,
+          "rank": 4
+        },
+        {
+          "playerId": "cloud08",
+          "username": "Cloud08",
+          "points": 2,
+          "rank": 5
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 2,
+          "rank": 6
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 0,
+          "rank": 7
+        },
+        {
+          "playerId": "ermanzo",
+          "username": "Ermanzo",
+          "points": 0,
+          "rank": 8
         }
       ]
     }
