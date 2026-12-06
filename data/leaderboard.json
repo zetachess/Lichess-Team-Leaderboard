@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-05T19:30:54.228Z",
+  "updatedAt": "2026-12-06T01:14:42.789Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819372,6 +819372,94 @@
           "username": "Ermanzo",
           "points": 0,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:LDjz1JK4",
+      "lichessId": "LDjz1JK4",
+      "type": "arena",
+      "name": "LMAO Day 478 Team Battle",
+      "startAt": "2026-12-05T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/LDjz1JK4",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 81,
+          "rank": 1
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 29,
+          "rank": 2
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 28,
+          "rank": 3
+        },
+        {
+          "playerId": "angriffsrochade",
+          "username": "Angriffsrochade",
+          "points": 21,
+          "rank": 4
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 16,
+          "rank": 5
+        },
+        {
+          "playerId": "petebronce",
+          "username": "PeteBronce",
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 7,
+          "rank": 9
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 5,
+          "rank": 10
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "siwalo2",
+          "username": "siwalo2",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 0,
+          "rank": 13
         }
       ]
     }
