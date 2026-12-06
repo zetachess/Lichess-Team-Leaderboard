@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-06T08:58:40.535Z",
+  "updatedAt": "2026-12-06T17:44:25.794Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819534,6 +819534,22 @@
           "username": "LegendaryChess_01",
           "points": 0,
           "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "arena:CXJOy3Np",
+      "lichessId": "CXJOy3Np",
+      "type": "arena",
+      "name": "49th Weekly Chess960 Blitz Team Battle",
+      "startAt": "2026-12-06T15:00:00.000Z",
+      "url": "https://lichess.org/tournament/CXJOy3Np",
+      "results": [
+        {
+          "playerId": "pedroaltamira2020",
+          "username": "PedroAltamira2020",
+          "points": 6,
+          "rank": 1
         }
       ]
     }
