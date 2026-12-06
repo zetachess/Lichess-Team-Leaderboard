@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-06T01:14:42.789Z",
+  "updatedAt": "2026-12-06T08:58:40.535Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819460,6 +819460,80 @@
           "username": "ElNylons",
           "points": 0,
           "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:kFSpIrXu",
+      "lichessId": "kFSpIrXu",
+      "type": "arena",
+      "name": "MARATÓN DE TITANES 4.J1 Team Battle",
+      "startAt": "2026-12-05T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/kFSpIrXu",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 25,
+          "rank": 1
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 12,
+          "rank": 2
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 3
+        },
+        {
+          "playerId": "legendarychess_01",
+          "username": "LegendaryChess_01",
+          "points": 0,
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "arena:Q7Mb3r77",
+      "lichessId": "Q7Mb3r77",
+      "type": "arena",
+      "name": "LMAO Night 478 Team Battle",
+      "startAt": "2026-12-05T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/Q7Mb3r77",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 61,
+          "rank": 1
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 3,
+          "rank": 2
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 3
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 0,
+          "rank": 4
+        },
+        {
+          "playerId": "legendarychess_01",
+          "username": "LegendaryChess_01",
+          "points": 0,
+          "rank": 5
         }
       ]
     }
