@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-07T04:36:22.824Z",
+  "updatedAt": "2026-12-07T16:15:46.078Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819772,6 +819772,106 @@
           "username": "PSampedro",
           "points": 0,
           "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "arena:weNBrLRg",
+      "lichessId": "weNBrLRg",
+      "type": "arena",
+      "name": "LMAO Night 479 Team Battle",
+      "startAt": "2026-12-06T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/weNBrLRg",
+      "results": [
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 28,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 18,
+          "rank": 2
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 15,
+          "rank": 3
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 14,
+          "rank": 4
+        },
+        {
+          "playerId": "mattobato",
+          "username": "mattobato",
+          "points": 13,
+          "rank": 5
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 11,
+          "rank": 6
+        },
+        {
+          "playerId": "cosavostra",
+          "username": "COSAVOSTRA",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 3,
+          "rank": 11
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 0,
+          "rank": 13
+        },
+        {
+          "playerId": "ahmat1998",
+          "username": "ahmat1998",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "ericklanford",
+          "username": "ericklanford",
+          "points": 0,
+          "rank": 15
         }
       ]
     }
