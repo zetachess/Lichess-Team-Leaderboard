@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-07T16:15:46.078Z",
+  "updatedAt": "2026-12-08T05:11:42.388Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -819872,6 +819872,82 @@
           "username": "ericklanford",
           "points": 0,
           "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "arena:91qov0OK",
+      "lichessId": "91qov0OK",
+      "type": "arena",
+      "name": "LMAO Day 480 Team Battle",
+      "startAt": "2026-12-07T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/91qov0OK",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 40,
+          "rank": 1
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 33,
+          "rank": 2
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 11,
+          "rank": 3
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 9,
+          "rank": 4
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 5,
+          "rank": 5
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 4,
+          "rank": 6
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 3,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 3,
+          "rank": 8
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 0,
+          "rank": 11
         }
       ]
     }
