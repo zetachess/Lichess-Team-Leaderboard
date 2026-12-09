@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-08T16:54:43.120Z",
+  "updatedAt": "2026-12-09T02:24:27.668Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820018,6 +820018,128 @@
           "username": "imnotahacker",
           "points": 0,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:WLfUMtPv",
+      "lichessId": "WLfUMtPv",
+      "type": "arena",
+      "name": "LMAO Day 481 Team Battle",
+      "startAt": "2026-12-08T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/WLfUMtPv",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 71,
+          "rank": 1
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 27,
+          "rank": 2
+        },
+        {
+          "playerId": "cazenga111",
+          "username": "Cazenga111",
+          "points": 20,
+          "rank": 3
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 16,
+          "rank": 4
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 5,
+          "rank": 5
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 6
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 3,
+          "rank": 7
+        },
+        {
+          "playerId": "danzino21",
+          "username": "Danzino21",
+          "points": 2,
+          "rank": 8
+        },
+        {
+          "playerId": "lukskordoba",
+          "username": "lukskordoba",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 0,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:usEka8bJ",
+      "lichessId": "usEka8bJ",
+      "type": "arena",
+      "name": "309-й Марафон стенка на стенку Team Battle",
+      "startAt": "2026-12-08T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/usEka8bJ",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 50,
+          "rank": 1
+        },
+        {
+          "playerId": "blitz_40",
+          "username": "Blitz_40",
+          "points": 30,
+          "rank": 2
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 14,
+          "rank": 3
+        },
+        {
+          "playerId": "hursitkip33",
+          "username": "hursitkip33",
+          "points": 4,
+          "rank": 4
+        },
+        {
+          "playerId": "claudio81",
+          "username": "Claudio81",
+          "points": 3,
+          "rank": 5
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 0,
+          "rank": 6
+        },
+        {
+          "playerId": "pravia1972",
+          "username": "pravia1972",
+          "points": 0,
+          "rank": 7
         }
       ]
     }
