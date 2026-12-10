@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-10T05:38:47.055Z",
+  "updatedAt": "2026-12-10T21:21:03.649Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820278,6 +820278,210 @@
           "username": "gafferz",
           "points": 0,
           "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "arena:yk6FU5B7",
+      "lichessId": "yk6FU5B7",
+      "type": "arena",
+      "name": "LMAO Night 482 Team Battle",
+      "startAt": "2026-12-09T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/yk6FU5B7",
+      "results": [
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 32,
+          "rank": 1
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 30,
+          "rank": 2
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 8,
+          "rank": 3
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 8,
+          "rank": 4
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 8,
+          "rank": 5
+        },
+        {
+          "playerId": "imnotahacker",
+          "username": "imnotahacker",
+          "points": 2,
+          "rank": 6
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 0,
+          "rank": 8
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "arena:QnW9du51",
+      "lichessId": "QnW9du51",
+      "type": "arena",
+      "name": "LMAO Day 483 Team Battle",
+      "startAt": "2026-12-10T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/QnW9du51",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 71,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 69,
+          "rank": 2
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 44,
+          "rank": 3
+        },
+        {
+          "playerId": "fanradu77",
+          "username": "fanradu77",
+          "points": 30,
+          "rank": 4
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 26,
+          "rank": 5
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 18,
+          "rank": 6
+        },
+        {
+          "playerId": "ghukas2010",
+          "username": "Ghukas2010",
+          "points": 10,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 4,
+          "rank": 8
+        },
+        {
+          "playerId": "ronnyhernandez89",
+          "username": "Ronnyhernandez89",
+          "points": 3,
+          "rank": 9
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "allesgehtzubruch",
+          "username": "allesgehtzubruch",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:5ZY3Px7f",
+      "lichessId": "5ZY3Px7f",
+      "type": "arena",
+      "name": "Lichess Liga 8A Team Battle",
+      "startAt": "2026-12-10T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/5ZY3Px7f",
+      "results": [
+        {
+          "playerId": "lightomorrowithtoday",
+          "username": "LighTomorrowithTODAY",
+          "points": 21,
+          "rank": 1
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 20,
+          "rank": 2
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 18,
+          "rank": 3
+        },
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 16,
+          "rank": 4
+        },
+        {
+          "playerId": "rocky64",
+          "username": "Rocky64",
+          "points": 6,
+          "rank": 5
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 5,
+          "rank": 6
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 2,
+          "rank": 7
         }
       ]
     }
