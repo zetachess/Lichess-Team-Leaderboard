@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-09T15:07:10.278Z",
+  "updatedAt": "2026-12-10T05:38:47.055Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820186,6 +820186,98 @@
           "username": "ElNylons",
           "points": 0,
           "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "arena:kc0V9xug",
+      "lichessId": "kc0V9xug",
+      "type": "arena",
+      "name": "LMAO Day 482 Team Battle",
+      "startAt": "2026-12-09T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/kc0V9xug",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 53,
+          "rank": 1
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 28,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 22,
+          "rank": 3
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 20,
+          "rank": 4
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 6,
+          "rank": 5
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 5,
+          "rank": 6
+        },
+        {
+          "playerId": "edomar246",
+          "username": "EdOmar246",
+          "points": 5,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 8
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 0,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "arena:wPO2j682",
+      "lichessId": "wPO2j682",
+      "type": "arena",
+      "name": "Lichess Bullet League 57A Team Battle",
+      "startAt": "2026-12-09T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/wPO2j682",
+      "results": [
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 8,
+          "rank": 1
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 2
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 0,
+          "rank": 3
         }
       ]
     }
