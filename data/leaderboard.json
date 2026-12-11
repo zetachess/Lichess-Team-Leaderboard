@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-10T21:21:03.649Z",
+  "updatedAt": "2026-12-11T10:57:39.637Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820482,6 +820482,52 @@
           "username": "eloyoff34",
           "points": 2,
           "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "arena:u392VFFw",
+      "lichessId": "u392VFFw",
+      "type": "arena",
+      "name": "LMAO Night 483 Team Battle",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/u392VFFw",
+      "results": [
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 40,
+          "rank": 1
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 32,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 16,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 12,
+          "rank": 4
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 10,
+          "rank": 5
+        },
+        {
+          "playerId": "healer69",
+          "username": "healer69",
+          "points": 0,
+          "rank": 6
         }
       ]
     }
