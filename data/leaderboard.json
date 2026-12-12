@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-11T10:57:39.637Z",
+  "updatedAt": "2026-12-12T04:01:23.487Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820528,6 +820528,146 @@
           "username": "healer69",
           "points": 0,
           "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "arena:0IqJJwT2",
+      "lichessId": "0IqJJwT2",
+      "type": "arena",
+      "name": "LMAO Day 484 Team Battle",
+      "startAt": "2026-12-11T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/0IqJJwT2",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 303,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 61,
+          "rank": 2
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 52,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 48,
+          "rank": 4
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 32,
+          "rank": 5
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 27,
+          "rank": 6
+        },
+        {
+          "playerId": "gilghs",
+          "username": "giLGHS",
+          "points": 25,
+          "rank": 7
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 21,
+          "rank": 8
+        },
+        {
+          "playerId": "kivanc_hasan2",
+          "username": "kivanc_hasan2",
+          "points": 20,
+          "rank": 9
+        },
+        {
+          "playerId": "dr-aranosky",
+          "username": "Dr-Aranosky",
+          "points": 18,
+          "rank": 10
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 16,
+          "rank": 11
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 3,
+          "rank": 12
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 2,
+          "rank": 13
+        },
+        {
+          "playerId": "sdwelikumbura",
+          "username": "sdwelikumbura",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 0,
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "arena:m8u9Re32",
+      "lichessId": "m8u9Re32",
+      "type": "arena",
+      "name": "154th Lichess Mega Team Battle",
+      "startAt": "2026-12-11T17:00:00.000Z",
+      "url": "https://lichess.org/tournament/m8u9Re32",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 26,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 12,
+          "rank": 2
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 2,
+          "rank": 3
+        },
+        {
+          "playerId": "zb_g",
+          "username": "ZB_G",
+          "points": 2,
+          "rank": 4
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 0,
+          "rank": 5
         }
       ]
     }
