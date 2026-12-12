@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-12T04:01:23.487Z",
+  "updatedAt": "2026-12-12T19:25:41.261Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820668,6 +820668,70 @@
           "username": "ZB_Sali",
           "points": 0,
           "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "arena:jk49FA8Z",
+      "lichessId": "jk49FA8Z",
+      "type": "arena",
+      "name": "LMAO Night 484 Team Battle",
+      "startAt": "2026-12-11T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/jk49FA8Z",
+      "results": [
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 60,
+          "rank": 1
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 24,
+          "rank": 2
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 24,
+          "rank": 3
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 16,
+          "rank": 4
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 15,
+          "rank": 5
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 9,
+          "rank": 6
+        },
+        {
+          "playerId": "markus1996",
+          "username": "Markus1996",
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 8
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 0,
+          "rank": 9
         }
       ]
     }
