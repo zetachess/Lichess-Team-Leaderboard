@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-12T19:25:41.261Z",
+  "updatedAt": "2026-12-13T08:00:31.927Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820732,6 +820732,158 @@
           "username": "gafferz",
           "points": 0,
           "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "arena:BGojSaDf",
+      "lichessId": "BGojSaDf",
+      "type": "arena",
+      "name": "LMAO Day 485 Team Battle",
+      "startAt": "2026-12-12T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/BGojSaDf",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 500,
+          "rank": 1
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 44,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 44,
+          "rank": 3
+        },
+        {
+          "playerId": "grancapanga",
+          "username": "grancapanga",
+          "points": 32,
+          "rank": 4
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 27,
+          "rank": 5
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 18,
+          "rank": 6
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 14,
+          "rank": 7
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 11,
+          "rank": 8
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 10,
+          "rank": 9
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 2,
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:Wuz0svXZ",
+      "lichessId": "Wuz0svXZ",
+      "type": "arena",
+      "name": "LMAO Night 485 Team Battle",
+      "startAt": "2026-12-12T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/Wuz0svXZ",
+      "results": [
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 90,
+          "rank": 1
+        },
+        {
+          "playerId": "luzardojunior",
+          "username": "LuzardoJunior",
+          "points": 86,
+          "rank": 2
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 81,
+          "rank": 3
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 42,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 30,
+          "rank": 5
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 20,
+          "rank": 6
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 16,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 3,
+          "rank": 8
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "samuelzhuang",
+          "username": "samuelzhuang",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 0,
+          "rank": 11
         }
       ]
     }
