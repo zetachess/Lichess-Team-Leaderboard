@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-13T08:00:31.927Z",
+  "updatedAt": "2026-12-13T23:38:19.430Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -820884,6 +820884,180 @@
           "username": "Thorpon66",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:hJR9nbHF",
+      "lichessId": "hJR9nbHF",
+      "type": "arena",
+      "name": "LMAO Day 486 Team Battle",
+      "startAt": "2026-12-13T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/hJR9nbHF",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 72,
+          "rank": 1
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 66,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 49,
+          "rank": 3
+        },
+        {
+          "playerId": "cloud08",
+          "username": "Cloud08",
+          "points": 28,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 28,
+          "rank": 5
+        },
+        {
+          "playerId": "dimmu_borgir_666",
+          "username": "Dimmu_Borgir_666",
+          "points": 24,
+          "rank": 6
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 16,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 5,
+          "rank": 8
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 0,
+          "rank": 9
+        },
+        {
+          "playerId": "cosavostra",
+          "username": "COSAVOSTRA",
+          "points": 0,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:GpfZPcDZ",
+      "lichessId": "GpfZPcDZ",
+      "type": "arena",
+      "name": "15+15-Sonntagnachmittag Team Battle",
+      "startAt": "2026-12-13T14:30:00.000Z",
+      "url": "https://lichess.org/tournament/GpfZPcDZ",
+      "results": [
+        {
+          "playerId": "rocky64",
+          "username": "Rocky64",
+          "points": 2,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:BWBE4mr1",
+      "lichessId": "BWBE4mr1",
+      "type": "arena",
+      "name": "Lichess Liga 8C Team Battle",
+      "startAt": "2026-12-13T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/BWBE4mr1",
+      "results": [
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 30,
+          "rank": 1
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 28,
+          "rank": 2
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 22,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 20,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 17,
+          "rank": 5
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 16,
+          "rank": 6
+        },
+        {
+          "playerId": "trueno666",
+          "username": "Trueno666",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 9,
+          "rank": 8
+        },
+        {
+          "playerId": "tendycanalleo",
+          "username": "TendyCanalleo",
+          "points": 8,
+          "rank": 9
+        },
+        {
+          "playerId": "fideoschirimbolescos",
+          "username": "FideosChirimbolescos",
+          "points": 6,
+          "rank": 10
+        },
+        {
+          "playerId": "rocky64",
+          "username": "Rocky64",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 13
         }
       ]
     }
