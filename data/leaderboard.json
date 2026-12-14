@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-13T23:38:19.430Z",
+  "updatedAt": "2026-12-14T10:59:28.414Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821058,6 +821058,82 @@
           "username": "ajedrezconzeta",
           "points": 0,
           "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:Hsc15vFm",
+      "lichessId": "Hsc15vFm",
+      "type": "arena",
+      "name": "LMAO Night 486 Team Battle",
+      "startAt": "2026-12-13T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/Hsc15vFm",
+      "results": [
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 66,
+          "rank": 1
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 42,
+          "rank": 2
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 32,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 28,
+          "rank": 4
+        },
+        {
+          "playerId": "eduardo_santelices",
+          "username": "eduardo_santelices",
+          "points": 14,
+          "rank": 5
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 12,
+          "rank": 6
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 6,
+          "rank": 8
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "halthapal",
+          "username": "HalThaPal",
+          "points": 0,
+          "rank": 11
         }
       ]
     }
