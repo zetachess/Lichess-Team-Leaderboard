@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-15T08:25:56.318Z",
+  "updatedAt": "2026-12-16T03:49:29.727Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821292,6 +821292,194 @@
           "username": "kratos82",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:9tTTt3Ge",
+      "lichessId": "9tTTt3Ge",
+      "type": "arena",
+      "name": "LMAO Day 488 Team Battle",
+      "startAt": "2026-12-15T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/9tTTt3Ge",
+      "results": [
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 46,
+          "rank": 1
+        },
+        {
+          "playerId": "cloud08",
+          "username": "Cloud08",
+          "points": 31,
+          "rank": 2
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 30,
+          "rank": 3
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 20,
+          "rank": 4
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 19,
+          "rank": 5
+        },
+        {
+          "playerId": "jokratak",
+          "username": "Jokratak",
+          "points": 16,
+          "rank": 6
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 13,
+          "rank": 7
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 12,
+          "rank": 8
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "ajaxi",
+          "username": "ajaxi",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 0,
+          "rank": 13
+        },
+        {
+          "playerId": "gilghs",
+          "username": "giLGHS",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "dwiyosafat",
+          "username": "dwiyOSAfat",
+          "points": 0,
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "arena:2bNy5xUb",
+      "lichessId": "2bNy5xUb",
+      "type": "arena",
+      "name": "310-й Марафон стенка на стенку Team Battle",
+      "startAt": "2026-12-15T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/2bNy5xUb",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 51,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 18,
+          "rank": 2
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 16,
+          "rank": 3
+        },
+        {
+          "playerId": "fanradu77",
+          "username": "fanradu77",
+          "points": 11,
+          "rank": 4
+        },
+        {
+          "playerId": "garronero",
+          "username": "garronero",
+          "points": 6,
+          "rank": 5
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 6,
+          "rank": 6
+        },
+        {
+          "playerId": "claudio81",
+          "username": "Claudio81",
+          "points": 5,
+          "rank": 7
+        },
+        {
+          "playerId": "lebohang-mphela",
+          "username": "LEBOHANG-MPHELA",
+          "points": 5,
+          "rank": 8
+        },
+        {
+          "playerId": "covero_filipado",
+          "username": "Covero_Filipado",
+          "points": 3,
+          "rank": 9
+        },
+        {
+          "playerId": "gerard0705",
+          "username": "Gerard0705",
+          "points": 3,
+          "rank": 10
+        },
+        {
+          "playerId": "blitz_40",
+          "username": "Blitz_40",
+          "points": 1,
+          "rank": 11
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 0,
+          "rank": 13
         }
       ]
     }
