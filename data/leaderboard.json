@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-16T03:49:29.727Z",
+  "updatedAt": "2026-12-16T15:13:53.885Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821480,6 +821480,88 @@
           "username": "endicraft",
           "points": 0,
           "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:eGbEl3eH",
+      "lichessId": "eGbEl3eH",
+      "type": "arena",
+      "name": "LMAO Night 488 Team Battle",
+      "startAt": "2026-12-15T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/eGbEl3eH",
+      "results": [
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 71,
+          "rank": 1
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 56,
+          "rank": 2
+        },
+        {
+          "playerId": "aliojin1892",
+          "username": "Aliojin1892",
+          "points": 38,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 30,
+          "rank": 4
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 25,
+          "rank": 5
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 20,
+          "rank": 6
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 1,
+          "rank": 10
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 0,
+          "rank": 12
         }
       ]
     }
