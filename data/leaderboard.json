@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-16T15:13:53.885Z",
+  "updatedAt": "2026-12-16T22:41:26.877Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821562,6 +821562,146 @@
           "username": "Pavelaguedomarrero",
           "points": 0,
           "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "arena:LAnmpa2s",
+      "lichessId": "LAnmpa2s",
+      "type": "arena",
+      "name": "LMAO Day 489 Team Battle",
+      "startAt": "2026-12-16T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/LAnmpa2s",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 376,
+          "rank": 1
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 58,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 54,
+          "rank": 3
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 45,
+          "rank": 4
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 24,
+          "rank": 5
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 14,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 5,
+          "rank": 9
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 4,
+          "rank": 11
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "ermanzo",
+          "username": "Ermanzo",
+          "points": 2,
+          "rank": 13
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "orce78",
+          "username": "Orce78",
+          "points": 0,
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "arena:JHLteE7k",
+      "lichessId": "JHLteE7k",
+      "type": "arena",
+      "name": "Lichess Bullet League 58A Team Battle",
+      "startAt": "2026-12-16T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/JHLteE7k",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 68,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 33,
+          "rank": 2
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 3
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 4,
+          "rank": 4
         }
       ]
     }
