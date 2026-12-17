@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-17T02:48:16.739Z",
+  "updatedAt": "2026-12-17T09:29:30.274Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821702,6 +821702,88 @@
           "username": "JorgeFG77",
           "points": 4,
           "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "arena:h5OeT9vm",
+      "lichessId": "h5OeT9vm",
+      "type": "arena",
+      "name": "LMAO Night 489 Team Battle",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/h5OeT9vm",
+      "results": [
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 28,
+          "rank": 1
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 25,
+          "rank": 2
+        },
+        {
+          "playerId": "orce78",
+          "username": "Orce78",
+          "points": 18,
+          "rank": 3
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 17,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 17,
+          "rank": 5
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 16,
+          "rank": 6
+        },
+        {
+          "playerId": "rafachess1977",
+          "username": "rafachess1977",
+          "points": 9,
+          "rank": 7
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 4,
+          "rank": 9
+        },
+        {
+          "playerId": "eduardo_santelices",
+          "username": "eduardo_santelices",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "igo2115",
+          "username": "igo2115",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 0,
+          "rank": 12
         }
       ]
     }
