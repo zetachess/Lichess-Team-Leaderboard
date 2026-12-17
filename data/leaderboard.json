@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-17T16:02:59.293Z",
+  "updatedAt": "2026-12-17T20:26:44.926Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821784,6 +821784,94 @@
           "username": "ElNylons",
           "points": 0,
           "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "arena:tyMMxlhN",
+      "lichessId": "tyMMxlhN",
+      "type": "arena",
+      "name": "LMAO Day 490 Team Battle",
+      "startAt": "2026-12-17T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/tyMMxlhN",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 300,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 89,
+          "rank": 2
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 57,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 50,
+          "rank": 4
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 25,
+          "rank": 5
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 20,
+          "rank": 6
+        },
+        {
+          "playerId": "gerard0705",
+          "username": "Gerard0705",
+          "points": 18,
+          "rank": 7
+        },
+        {
+          "playerId": "platab",
+          "username": "platAB",
+          "points": 11,
+          "rank": 8
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 10,
+          "rank": 9
+        },
+        {
+          "playerId": "pravia1972",
+          "username": "pravia1972",
+          "points": 5,
+          "rank": 10
+        },
+        {
+          "playerId": "gafferz",
+          "username": "gafferz",
+          "points": 5,
+          "rank": 11
+        },
+        {
+          "playerId": "kakichulo",
+          "username": "kakichulo",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 13
         }
       ]
     }
