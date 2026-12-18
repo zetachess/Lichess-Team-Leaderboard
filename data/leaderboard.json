@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-18T02:44:32.788Z",
+  "updatedAt": "2026-12-18T08:49:08.783Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -821948,6 +821948,70 @@
           "username": "eloyoff34",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:oiW1Rjte",
+      "lichessId": "oiW1Rjte",
+      "type": "arena",
+      "name": "LMAO Night 490 Team Battle",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/oiW1Rjte",
+      "results": [
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 50,
+          "rank": 1
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 35,
+          "rank": 2
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 32,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 31,
+          "rank": 4
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 28,
+          "rank": 5
+        },
+        {
+          "playerId": "outsourcer",
+          "username": "Outsourcer",
+          "points": 23,
+          "rank": 6
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 18,
+          "rank": 7
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 16,
+          "rank": 8
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 12,
+          "rank": 9
         }
       ]
     }
