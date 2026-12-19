@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-19T02:39:06.872Z",
+  "updatedAt": "2026-12-19T08:34:31.130Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822146,6 +822146,64 @@
           "username": "fanradu77",
           "points": 25,
           "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "arena:HXWyliok",
+      "lichessId": "HXWyliok",
+      "type": "arena",
+      "name": "LMAO Night 491 Team Battle",
+      "startAt": "2026-12-18T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/HXWyliok",
+      "results": [
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 30,
+          "rank": 1
+        },
+        {
+          "playerId": "rafachess1977",
+          "username": "rafachess1977",
+          "points": 28,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 15,
+          "rank": 3
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 9,
+          "rank": 4
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 4,
+          "rank": 5
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 3,
+          "rank": 6
+        },
+        {
+          "playerId": "outsourcer",
+          "username": "Outsourcer",
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "playerId": "ahmat1998",
+          "username": "ahmat1998",
+          "points": 2,
+          "rank": 8
         }
       ]
     }
