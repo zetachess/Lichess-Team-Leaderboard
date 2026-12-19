@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-19T18:48:46.394Z",
+  "updatedAt": "2026-12-19T21:58:04.668Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822204,6 +822204,94 @@
           "username": "ahmat1998",
           "points": 2,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:lrFqdsl3",
+      "lichessId": "lrFqdsl3",
+      "type": "arena",
+      "name": "LMAO Day 492 Team Battle",
+      "startAt": "2026-12-19T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/lrFqdsl3",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 46,
+          "rank": 1
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 34,
+          "rank": 2
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 28,
+          "rank": 3
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 24,
+          "rank": 4
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 23,
+          "rank": 5
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 19,
+          "rank": 6
+        },
+        {
+          "playerId": "gerard0705",
+          "username": "Gerard0705",
+          "points": 13,
+          "rank": 7
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 6,
+          "rank": 8
+        },
+        {
+          "playerId": "celtadevigo",
+          "username": "celtadevigo",
+          "points": 4,
+          "rank": 9
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 1,
+          "rank": 10
+        },
+        {
+          "playerId": "ghukas2010",
+          "username": "Ghukas2010",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "cazenga111",
+          "username": "Cazenga111",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "ramoneti2264",
+          "username": "Ramoneti2264",
+          "points": 0,
+          "rank": 13
         }
       ]
     }
