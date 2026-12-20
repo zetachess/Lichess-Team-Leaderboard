@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-20T20:11:35.863Z",
+  "updatedAt": "2026-12-20T23:42:03.999Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822472,6 +822472,64 @@
           "username": "ajedrezconzeta",
           "points": 0,
           "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:Z2Uyh4l1",
+      "lichessId": "Z2Uyh4l1",
+      "type": "arena",
+      "name": "Lichess Liga 8C Team Battle",
+      "startAt": "2026-12-20T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/Z2Uyh4l1",
+      "results": [
+        {
+          "playerId": "lightomorrowithtoday",
+          "username": "LighTomorrowithTODAY",
+          "points": 21,
+          "rank": 1
+        },
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 16,
+          "rank": 2
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 16,
+          "rank": 3
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 4,
+          "rank": 4
+        },
+        {
+          "playerId": "rrirrautentico",
+          "username": "RRiRRautentico",
+          "points": 4,
+          "rank": 5
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 4,
+          "rank": 6
+        },
+        {
+          "playerId": "knegoff",
+          "username": "Knegoff",
+          "points": 3,
+          "rank": 7
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 8
         }
       ]
     }
