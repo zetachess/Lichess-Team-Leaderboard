@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-20T16:14:00.260Z",
+  "updatedAt": "2026-12-20T20:11:35.863Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822368,6 +822368,110 @@
           "username": "Outsourcer",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:l0iPVfGR",
+      "lichessId": "l0iPVfGR",
+      "type": "arena",
+      "name": "LMAO Day 493 Team Battle",
+      "startAt": "2026-12-20T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/l0iPVfGR",
+      "results": [
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 90,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 40,
+          "rank": 2
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 30,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 26,
+          "rank": 4
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 16,
+          "rank": 5
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 6,
+          "rank": 8
+        },
+        {
+          "playerId": "diegodpchess01",
+          "username": "diegodpchess01",
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 3,
+          "rank": 10
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "celtadevigo",
+          "username": "celtadevigo",
+          "points": 0,
+          "rank": 12
+        },
+        {
+          "playerId": "hectormg",
+          "username": "HectorMG",
+          "points": 0,
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "id": "arena:ECD5ot3C",
+      "lichessId": "ECD5ot3C",
+      "type": "arena",
+      "name": "15+15-Sonntagnachmittag Team Battle",
+      "startAt": "2026-12-20T14:30:00.000Z",
+      "url": "https://lichess.org/tournament/ECD5ot3C",
+      "results": [
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 1
         }
       ]
     }
