@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-21T02:39:36.962Z",
+  "updatedAt": "2026-12-21T09:39:34.629Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822530,6 +822530,58 @@
           "username": "eloyoff34",
           "points": 0,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:WFufZars",
+      "lichessId": "WFufZars",
+      "type": "arena",
+      "name": "LMAO Night 493 Team Battle",
+      "startAt": "2026-12-20T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/WFufZars",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 26,
+          "rank": 1
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 24,
+          "rank": 2
+        },
+        {
+          "playerId": "farodriguez",
+          "username": "Farodriguez",
+          "points": 19,
+          "rank": 3
+        },
+        {
+          "playerId": "khan_07",
+          "username": "khan_07",
+          "points": 19,
+          "rank": 4
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 12,
+          "rank": 5
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 4,
+          "rank": 6
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 3,
+          "rank": 7
         }
       ]
     }
