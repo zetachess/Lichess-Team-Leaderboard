@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-22T07:56:41.740Z",
+  "updatedAt": "2026-12-22T15:42:00.026Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822658,6 +822658,76 @@
           "username": "eloyoff34",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:9OzTlbCe",
+      "lichessId": "9OzTlbCe",
+      "type": "arena",
+      "name": "LMAO Night 494 Team Battle",
+      "startAt": "2026-12-21T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/9OzTlbCe",
+      "results": [
+        {
+          "playerId": "queroicami",
+          "username": "QueroIcami",
+          "points": 52,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 49,
+          "rank": 2
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 30,
+          "rank": 3
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 13,
+          "rank": 4
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 12,
+          "rank": 5
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 9,
+          "rank": 6
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 6,
+          "rank": 7
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 6,
+          "rank": 8
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 9
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 0,
+          "rank": 10
         }
       ]
     }
