@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-22T15:42:00.026Z",
+  "updatedAt": "2026-12-22T21:01:38.901Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822728,6 +822728,176 @@
           "username": "ZB_Sali",
           "points": 0,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:kXyA4R5i",
+      "lichessId": "kXyA4R5i",
+      "type": "arena",
+      "name": "LMAO Day 495 Team Battle",
+      "startAt": "2026-12-22T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/kXyA4R5i",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 300,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 139,
+          "rank": 2
+        },
+        {
+          "playerId": "queroicami",
+          "username": "QueroIcami",
+          "points": 65,
+          "rank": 3
+        },
+        {
+          "playerId": "cuerosky",
+          "username": "cuerosky",
+          "points": 60,
+          "rank": 4
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 33,
+          "rank": 5
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 19,
+          "rank": 6
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 17,
+          "rank": 7
+        },
+        {
+          "playerId": "korkakis",
+          "username": "Korkakis",
+          "points": 12,
+          "rank": 8
+        },
+        {
+          "playerId": "cazenga111",
+          "username": "Cazenga111",
+          "points": 7,
+          "rank": 9
+        },
+        {
+          "playerId": "markamp",
+          "username": "markamp",
+          "points": 6,
+          "rank": 10
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 6,
+          "rank": 11
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 4,
+          "rank": 13
+        },
+        {
+          "playerId": "pravia1972",
+          "username": "pravia1972",
+          "points": 4,
+          "rank": 14
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 15
+        },
+        {
+          "playerId": "tyrinl",
+          "username": "Tyrinl",
+          "points": 2,
+          "rank": 16
+        },
+        {
+          "playerId": "ghukas2010",
+          "username": "Ghukas2010",
+          "points": 0,
+          "rank": 17
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 18
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 0,
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "id": "arena:CczUN57j",
+      "lichessId": "CczUN57j",
+      "type": "arena",
+      "name": "311-й Марафон стенка на стенку Team Battle",
+      "startAt": "2026-12-22T16:00:00.000Z",
+      "url": "https://lichess.org/tournament/CczUN57j",
+      "results": [
+        {
+          "playerId": "blitz_40",
+          "username": "Blitz_40",
+          "points": 50,
+          "rank": 1
+        },
+        {
+          "playerId": "siwalo2",
+          "username": "siwalo2",
+          "points": 35,
+          "rank": 2
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 35,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 8,
+          "rank": 4
+        },
+        {
+          "playerId": "oberschlumpf",
+          "username": "oberschlumpf",
+          "points": 2,
+          "rank": 5
+        },
+        {
+          "playerId": "enot_v_galoshah",
+          "username": "Enot_v_Galoshah",
+          "points": 0,
+          "rank": 6
         }
       ]
     }
