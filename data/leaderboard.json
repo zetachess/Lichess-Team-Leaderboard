@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-23T14:59:34.943Z",
+  "updatedAt": "2026-12-23T20:30:07.821Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822968,6 +822968,124 @@
           "username": "sutucale",
           "points": 0,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:tc41VliH",
+      "lichessId": "tc41VliH",
+      "type": "arena",
+      "name": "LMAO Day 496 Team Battle",
+      "startAt": "2026-12-23T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/tc41VliH",
+      "results": [
+        {
+          "playerId": "queroicami",
+          "username": "QueroIcami",
+          "points": 317,
+          "rank": 1
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 74,
+          "rank": 2
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 73,
+          "rank": 3
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 54,
+          "rank": 4
+        },
+        {
+          "playerId": "mattobato",
+          "username": "mattobato",
+          "points": 38,
+          "rank": 5
+        },
+        {
+          "playerId": "ryssy",
+          "username": "Ryssy",
+          "points": 23,
+          "rank": 6
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 21,
+          "rank": 7
+        },
+        {
+          "playerId": "e8nova",
+          "username": "E8Nova",
+          "points": 18,
+          "rank": 8
+        },
+        {
+          "playerId": "zoilogonzalez",
+          "username": "ZoiloGonzalez",
+          "points": 18,
+          "rank": 9
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 16,
+          "rank": 10
+        },
+        {
+          "playerId": "korkakis",
+          "username": "Korkakis",
+          "points": 13,
+          "rank": 11
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 4,
+          "rank": 13
+        },
+        {
+          "playerId": "pravia1972",
+          "username": "pravia1972",
+          "points": 4,
+          "rank": 14
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 3,
+          "rank": 15
+        },
+        {
+          "playerId": "kakichulo",
+          "username": "kakichulo",
+          "points": 2,
+          "rank": 16
+        },
+        {
+          "playerId": "caganozgur",
+          "username": "caganozgur",
+          "points": 2,
+          "rank": 17
+        },
+        {
+          "playerId": "hectormg",
+          "username": "HectorMG",
+          "points": 0,
+          "rank": 18
         }
       ]
     }
