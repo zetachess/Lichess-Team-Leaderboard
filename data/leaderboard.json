@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-23T07:23:23.679Z",
+  "updatedAt": "2026-12-23T14:59:34.943Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -822898,6 +822898,76 @@
           "username": "Enot_v_Galoshah",
           "points": 0,
           "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "arena:dVgVuXSk",
+      "lichessId": "dVgVuXSk",
+      "type": "arena",
+      "name": "LMAO Night 495 Team Battle",
+      "startAt": "2026-12-22T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/dVgVuXSk",
+      "results": [
+        {
+          "playerId": "queroicami",
+          "username": "QueroIcami",
+          "points": 360,
+          "rank": 1
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 48,
+          "rank": 2
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 36,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 32,
+          "rank": 4
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 16,
+          "rank": 5
+        },
+        {
+          "playerId": "zoilogonzalez",
+          "username": "ZoiloGonzalez",
+          "points": 8,
+          "rank": 6
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "zb_sali",
+          "username": "ZB_Sali",
+          "points": 3,
+          "rank": 8
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 10
         }
       ]
     }
