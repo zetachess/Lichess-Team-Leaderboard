@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-23T20:30:07.821Z",
+  "updatedAt": "2026-12-24T00:48:02.631Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823086,6 +823086,22 @@
           "username": "HectorMG",
           "points": 0,
           "rank": 18
+        }
+      ]
+    },
+    {
+      "id": "arena:IGYnGbhT",
+      "lichessId": "IGYnGbhT",
+      "type": "arena",
+      "name": "Lichess Bullet League 59A Team Battle",
+      "startAt": "2026-12-23T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/IGYnGbhT",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 0,
+          "rank": 1
         }
       ]
     }
