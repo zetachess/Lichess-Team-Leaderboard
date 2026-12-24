@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-24T07:13:07.905Z",
+  "updatedAt": "2026-12-24T14:56:18.686Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823102,6 +823102,88 @@
           "username": "kratos82",
           "points": 0,
           "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:Yo3F0qXN",
+      "lichessId": "Yo3F0qXN",
+      "type": "arena",
+      "name": "LMAO Night 496 Team Battle",
+      "startAt": "2026-12-23T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/Yo3F0qXN",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 89,
+          "rank": 1
+        },
+        {
+          "playerId": "joejan",
+          "username": "Joejan",
+          "points": 59,
+          "rank": 2
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 45,
+          "rank": 3
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 39,
+          "rank": 4
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 10,
+          "rank": 5
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 8,
+          "rank": 6
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 6,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 5,
+          "rank": 8
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 9
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 11
+        },
+        {
+          "playerId": "vasco123456",
+          "username": "Vasco123456",
+          "points": 0,
+          "rank": 12
         }
       ]
     }
