@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-24T20:30:54.704Z",
+  "updatedAt": "2026-12-25T00:44:49.785Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823308,6 +823308,46 @@
           "username": "HectorMG",
           "points": 0,
           "rank": 19
+        }
+      ]
+    },
+    {
+      "id": "arena:TJ1hDoeA",
+      "lichessId": "TJ1hDoeA",
+      "type": "arena",
+      "name": "Lichess Liga 8B Team Battle",
+      "startAt": "2026-12-24T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/TJ1hDoeA",
+      "results": [
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 16,
+          "rank": 1
+        },
+        {
+          "playerId": "bergheim004",
+          "username": "Bergheim004",
+          "points": 12,
+          "rank": 2
+        },
+        {
+          "playerId": "papuchi43",
+          "username": "papuchi43",
+          "points": 11,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 5,
+          "rank": 4
+        },
+        {
+          "playerId": "blablebli74",
+          "username": "blablebli74",
+          "points": 0,
+          "rank": 5
         }
       ]
     }
