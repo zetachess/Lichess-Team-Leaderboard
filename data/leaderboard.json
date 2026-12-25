@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-25T06:59:47.442Z",
+  "updatedAt": "2026-12-25T14:37:36.107Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823348,6 +823348,70 @@
           "username": "blablebli74",
           "points": 0,
           "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "arena:T5W583Pj",
+      "lichessId": "T5W583Pj",
+      "type": "arena",
+      "name": "LMAO Night 497 Team Battle",
+      "startAt": "2026-12-24T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/T5W583Pj",
+      "results": [
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 29,
+          "rank": 1
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 23,
+          "rank": 2
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 16,
+          "rank": 3
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 14,
+          "rank": 4
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 6,
+          "rank": 5
+        },
+        {
+          "playerId": "allesgehtzubruch",
+          "username": "allesgehtzubruch",
+          "points": 2,
+          "rank": 6
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 2,
+          "rank": 8
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 0,
+          "rank": 9
         }
       ]
     }
