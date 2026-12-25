@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-25T14:37:36.107Z",
+  "updatedAt": "2026-12-25T20:07:15.408Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823412,6 +823412,198 @@
           "username": "LUCIFERMORNIGSTAR666",
           "points": 0,
           "rank": 9
+        }
+      ]
+    },
+    {
+      "id": "arena:PHFSIRxp",
+      "lichessId": "PHFSIRxp",
+      "type": "arena",
+      "name": "LMAO Day 498 Team Battle",
+      "startAt": "2026-12-25T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/PHFSIRxp",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 99,
+          "rank": 1
+        },
+        {
+          "playerId": "meijin66",
+          "username": "Meijin66",
+          "points": 56,
+          "rank": 2
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 44,
+          "rank": 3
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 39,
+          "rank": 4
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 26,
+          "rank": 5
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 20,
+          "rank": 6
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 20,
+          "rank": 7
+        },
+        {
+          "playerId": "leonardocarlos1234",
+          "username": "LeonardoCarlos1234",
+          "points": 15,
+          "rank": 8
+        },
+        {
+          "playerId": "asesino_delajedrez",
+          "username": "AsEsiNo_DeLaJeDrEz",
+          "points": 10,
+          "rank": 9
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 9,
+          "rank": 10
+        },
+        {
+          "playerId": "epaleepale",
+          "username": "epaleepale",
+          "points": 8,
+          "rank": 11
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 6,
+          "rank": 12
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 4,
+          "rank": 13
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 3,
+          "rank": 14
+        },
+        {
+          "playerId": "hlbullet",
+          "username": "HLbullet",
+          "points": 3,
+          "rank": 15
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 16
+        },
+        {
+          "playerId": "celtadevigo",
+          "username": "celtadevigo",
+          "points": 0,
+          "rank": 17
+        },
+        {
+          "playerId": "caganozgur",
+          "username": "caganozgur",
+          "points": 0,
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "id": "arena:yiEJzhgN",
+      "lichessId": "yiEJzhgN",
+      "type": "arena",
+      "name": "1st UBWC Qulifier Part 3 Team Battle",
+      "startAt": "2026-12-25T14:30:00.000Z",
+      "url": "https://lichess.org/tournament/yiEJzhgN",
+      "results": [
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 24,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:IPCV5aU6",
+      "lichessId": "IPCV5aU6",
+      "type": "arena",
+      "name": "155th Lichess Mega Team Battle",
+      "startAt": "2026-12-25T17:00:00.000Z",
+      "url": "https://lichess.org/tournament/IPCV5aU6",
+      "results": [
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 20,
+          "rank": 1
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 20,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 9,
+          "rank": 3
+        },
+        {
+          "playerId": "epaleepale",
+          "username": "epaleepale",
+          "points": 0,
+          "rank": 4
+        },
+        {
+          "playerId": "danridesthewall",
+          "username": "danridesthewall",
+          "points": 0,
+          "rank": 5
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 6
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 0,
+          "rank": 7
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 8
         }
       ]
     }
