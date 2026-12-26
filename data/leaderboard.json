@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-26T17:32:39.398Z",
+  "updatedAt": "2026-12-26T21:04:34.913Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823662,6 +823662,112 @@
           "username": "LUCIFERMORNIGSTAR666",
           "points": 0,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:XMUIbaAD",
+      "lichessId": "XMUIbaAD",
+      "type": "arena",
+      "name": "LMAO Day 499 Team Battle",
+      "startAt": "2026-12-26T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/XMUIbaAD",
+      "results": [
+        {
+          "playerId": "kalantaryan",
+          "username": "kalantaryan",
+          "points": 432,
+          "rank": 1
+        },
+        {
+          "playerId": "mattobato",
+          "username": "mattobato",
+          "points": 206,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 125,
+          "rank": 3
+        },
+        {
+          "playerId": "alehin2021",
+          "username": "alehin2021",
+          "points": 63,
+          "rank": 4
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 35,
+          "rank": 5
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 24,
+          "rank": 6
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 22,
+          "rank": 7
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 17,
+          "rank": 8
+        },
+        {
+          "playerId": "jmag",
+          "username": "jmag",
+          "points": 12,
+          "rank": 9
+        },
+        {
+          "playerId": "sigaramsiva64",
+          "username": "sigaramsiva64",
+          "points": 12,
+          "rank": 10
+        },
+        {
+          "playerId": "pikachicken",
+          "username": "PiKaChIcKeN",
+          "points": 11,
+          "rank": 11
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 1,
+          "rank": 13
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 1,
+          "rank": 14
+        },
+        {
+          "playerId": "leonardocarlos1234",
+          "username": "LeonardoCarlos1234",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 0,
+          "rank": 16
         }
       ]
     }
