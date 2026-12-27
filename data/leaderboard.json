@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-27T18:45:45.026Z",
+  "updatedAt": "2026-12-27T22:40:19.697Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823854,6 +823854,82 @@
       ]
     },
     {
+      "id": "arena:kfOUzo3c",
+      "lichessId": "kfOUzo3c",
+      "type": "arena",
+      "name": "LMAO Day 500 Team Battle",
+      "startAt": "2026-12-27T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/kfOUzo3c",
+      "results": [
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 51,
+          "rank": 1
+        },
+        {
+          "playerId": "uncle-money",
+          "username": "uncle-money",
+          "points": 32,
+          "rank": 2
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 23,
+          "rank": 3
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 18,
+          "rank": 4
+        },
+        {
+          "playerId": "pilgrim2007",
+          "username": "Pilgrim2007",
+          "points": 16,
+          "rank": 5
+        },
+        {
+          "playerId": "orzowey",
+          "username": "orzowey",
+          "points": 3,
+          "rank": 6
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 3,
+          "rank": 7
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 2,
+          "rank": 8
+        },
+        {
+          "playerId": "khochinov",
+          "username": "khochinov",
+          "points": 0,
+          "rank": 9
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "nicoprocl",
+          "username": "Nicoprocl",
+          "points": 0,
+          "rank": 11
+        }
+      ]
+    },
+    {
       "id": "arena:iTUvYOXl",
       "lichessId": "iTUvYOXl",
       "type": "arena",
@@ -823872,6 +823948,22 @@
           "username": "ajedrezconzeta",
           "points": 0,
           "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "arena:MB629Nmk",
+      "lichessId": "MB629Nmk",
+      "type": "arena",
+      "name": "Team Bullet Tournament Team Battle",
+      "startAt": "2026-12-27T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/MB629Nmk",
+      "results": [
+        {
+          "playerId": "arielhechavarria",
+          "username": "arielhechavarria",
+          "points": 0,
+          "rank": 1
         }
       ]
     }
