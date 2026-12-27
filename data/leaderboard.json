@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-27T13:58:22.622Z",
+  "updatedAt": "2026-12-27T18:45:45.026Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823850,6 +823850,28 @@
           "username": "notcorn",
           "points": 0,
           "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "arena:iTUvYOXl",
+      "lichessId": "iTUvYOXl",
+      "type": "arena",
+      "name": "15+15-Sonntagnachmittag Team Battle",
+      "startAt": "2026-12-27T14:30:00.000Z",
+      "url": "https://lichess.org/tournament/iTUvYOXl",
+      "results": [
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 2,
+          "rank": 1
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 2
         }
       ]
     }
