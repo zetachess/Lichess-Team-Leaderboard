@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-28T09:58:29.683Z",
+  "updatedAt": "2026-12-28T20:41:25.392Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824040,6 +824040,52 @@
           "username": "Anonymus13",
           "points": 0,
           "rank": 11
+        }
+      ]
+    },
+    {
+      "id": "arena:3ELgZwQp",
+      "lichessId": "3ELgZwQp",
+      "type": "arena",
+      "name": "LMAO Day 501 Team Battle",
+      "startAt": "2026-12-28T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/3ELgZwQp",
+      "results": [
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 46,
+          "rank": 1
+        },
+        {
+          "playerId": "musshhu",
+          "username": "musshhu",
+          "points": 21,
+          "rank": 2
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 9,
+          "rank": 3
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 6,
+          "rank": 4
+        },
+        {
+          "playerId": "kakichulo",
+          "username": "kakichulo",
+          "points": 2,
+          "rank": 5
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 0,
+          "rank": 6
         }
       ]
     }
