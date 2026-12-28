@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-28T02:22:49.822Z",
+  "updatedAt": "2026-12-28T09:58:29.683Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -823964,6 +823964,82 @@
           "username": "arielhechavarria",
           "points": 0,
           "rank": 1
+        }
+      ]
+    },
+    {
+      "id": "arena:k176Wjso",
+      "lichessId": "k176Wjso",
+      "type": "arena",
+      "name": "LMAO Night 500 Team Battle",
+      "startAt": "2026-12-27T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/k176Wjso",
+      "results": [
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 67,
+          "rank": 1
+        },
+        {
+          "playerId": "augustus20",
+          "username": "Augustus20",
+          "points": 32,
+          "rank": 2
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 32,
+          "rank": 3
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 24,
+          "rank": 4
+        },
+        {
+          "playerId": "sukuna_23",
+          "username": "SUKUNA_23",
+          "points": 18,
+          "rank": 5
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 12,
+          "rank": 6
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 5,
+          "rank": 7
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 4,
+          "rank": 8
+        },
+        {
+          "playerId": "nicoprocl",
+          "username": "Nicoprocl",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 0,
+          "rank": 10
+        },
+        {
+          "playerId": "anonymus13",
+          "username": "Anonymus13",
+          "points": 0,
+          "rank": 11
         }
       ]
     }
