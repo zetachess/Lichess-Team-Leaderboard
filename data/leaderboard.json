@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-29T03:12:52.562Z",
+  "updatedAt": "2026-12-29T11:20:42.689Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824086,6 +824086,64 @@
           "username": "eloyoff34",
           "points": 0,
           "rank": 6
+        }
+      ]
+    },
+    {
+      "id": "arena:26p5QW85",
+      "lichessId": "26p5QW85",
+      "type": "arena",
+      "name": "LMAO Night 501 Team Battle",
+      "startAt": "2026-12-28T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/26p5QW85",
+      "results": [
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 33,
+          "rank": 1
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 21,
+          "rank": 2
+        },
+        {
+          "playerId": "ronnyhernandez89",
+          "username": "Ronnyhernandez89",
+          "points": 17,
+          "rank": 3
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 12,
+          "rank": 4
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 8,
+          "rank": 5
+        },
+        {
+          "playerId": "pavelaguedomarrero",
+          "username": "Pavelaguedomarrero",
+          "points": 5,
+          "rank": 6
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 4,
+          "rank": 7
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 2,
+          "rank": 8
         }
       ]
     }
