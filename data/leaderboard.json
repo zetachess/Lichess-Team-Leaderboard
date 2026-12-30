@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-30T14:57:06.325Z",
+  "updatedAt": "2026-12-30T23:35:57.745Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824296,6 +824296,140 @@
           "username": "dolmax",
           "points": 0,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "arena:d67VdYf2",
+      "lichessId": "d67VdYf2",
+      "type": "arena",
+      "name": "LMAO Day 503 Team Battle",
+      "startAt": "2026-12-30T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/d67VdYf2",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 63,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 38,
+          "rank": 2
+        },
+        {
+          "playerId": "karaaaslan_haso1903",
+          "username": "karaaaslan_haso1903",
+          "points": 20,
+          "rank": 3
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 13,
+          "rank": 4
+        },
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 13,
+          "rank": 5
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 12,
+          "rank": 6
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "lightomorrowithtoday",
+          "username": "LighTomorrowithTODAY",
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "playerId": "karaaslan_hasan",
+          "username": "karaaslan_hasan",
+          "points": 8,
+          "rank": 9
+        },
+        {
+          "playerId": "rafachess1977",
+          "username": "rafachess1977",
+          "points": 5,
+          "rank": 10
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 4,
+          "rank": 11
+        },
+        {
+          "playerId": "caganozgur",
+          "username": "caganozgur",
+          "points": 4,
+          "rank": 12
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 13
+        },
+        {
+          "playerId": "kivanc_hasan",
+          "username": "kivanc_hasan",
+          "points": 0,
+          "rank": 14
+        },
+        {
+          "playerId": "jorgefg",
+          "username": "JorgeFG",
+          "points": 0,
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "id": "arena:4jOMwltu",
+      "lichessId": "4jOMwltu",
+      "type": "arena",
+      "name": "Lichess Bullet League 60A Team Battle",
+      "startAt": "2026-12-30T19:00:00.000Z",
+      "url": "https://lichess.org/tournament/4jOMwltu",
+      "results": [
+        {
+          "playerId": "toribiov",
+          "username": "toribiov",
+          "points": 57,
+          "rank": 1
+        },
+        {
+          "playerId": "rdcoltt",
+          "username": "RdColtt",
+          "points": 2,
+          "rank": 2
+        },
+        {
+          "playerId": "ajedrezconzeta",
+          "username": "ajedrezconzeta",
+          "points": 0,
+          "rank": 3
+        },
+        {
+          "playerId": "claudio81",
+          "username": "Claudio81",
+          "points": 0,
+          "rank": 4
         }
       ]
     }
