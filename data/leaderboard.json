@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-30T06:51:22.614Z",
+  "updatedAt": "2026-12-30T14:57:06.325Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824226,6 +824226,76 @@
           "username": "ElNylons",
           "points": 0,
           "rank": 12
+        }
+      ]
+    },
+    {
+      "id": "arena:70tJG6QW",
+      "lichessId": "70tJG6QW",
+      "type": "arena",
+      "name": "LMAO Night 502 Team Battle",
+      "startAt": "2026-12-29T20:00:00.000Z",
+      "url": "https://lichess.org/tournament/70tJG6QW",
+      "results": [
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 31,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 27,
+          "rank": 2
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 19,
+          "rank": 3
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 13,
+          "rank": 4
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 11,
+          "rank": 5
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 11,
+          "rank": 6
+        },
+        {
+          "playerId": "ronnyhernandez89",
+          "username": "Ronnyhernandez89",
+          "points": 7,
+          "rank": 7
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 3,
+          "rank": 8
+        },
+        {
+          "playerId": "musshhu",
+          "username": "musshhu",
+          "points": 2,
+          "rank": 9
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 0,
+          "rank": 10
         }
       ]
     }
