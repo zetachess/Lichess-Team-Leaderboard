@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-29T18:56:39.884Z",
+  "updatedAt": "2026-12-30T00:17:51.255Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824144,6 +824144,88 @@
           "username": "LUCIFERMORNIGSTAR666",
           "points": 2,
           "rank": 8
+        }
+      ]
+    },
+    {
+      "id": "arena:iYyqhj28",
+      "lichessId": "iYyqhj28",
+      "type": "arena",
+      "name": "LMAO Day 502 Team Battle",
+      "startAt": "2026-12-29T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/iYyqhj28",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 51,
+          "rank": 1
+        },
+        {
+          "playerId": "damefruta",
+          "username": "damefruta",
+          "points": 42,
+          "rank": 2
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 18,
+          "rank": 3
+        },
+        {
+          "playerId": "musshhu",
+          "username": "musshhu",
+          "points": 12,
+          "rank": 4
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 12,
+          "rank": 5
+        },
+        {
+          "playerId": "orzowey",
+          "username": "orzowey",
+          "points": 8,
+          "rank": 6
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 8,
+          "rank": 7
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 7,
+          "rank": 8
+        },
+        {
+          "playerId": "lucifermornigstar666",
+          "username": "LUCIFERMORNIGSTAR666",
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "playerId": "jorgefg77",
+          "username": "JorgeFG77",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "amjd2018",
+          "username": "Amjd2018",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 0,
+          "rank": 12
         }
       ]
     }
