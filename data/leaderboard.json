@@ -1,6 +1,6 @@
 {
   "team": "colegas-de-kike",
-  "updatedAt": "2026-12-31T16:45:10.458Z",
+  "updatedAt": "2026-12-31T22:15:29.491Z",
   "coverageFrom": "2020-04-12T10:30:00.000Z",
   "tournaments": [
     {
@@ -824520,6 +824520,140 @@
         {
           "playerId": "kratos82",
           "username": "kratos82",
+          "points": 0,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "arena:BVbvsJo1",
+      "lichessId": "BVbvsJo1",
+      "type": "arena",
+      "name": "LMAO Day 504 Team Battle",
+      "startAt": "2026-12-31T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/BVbvsJo1",
+      "results": [
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 53,
+          "rank": 1
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 41,
+          "rank": 2
+        },
+        {
+          "playerId": "elnylons",
+          "username": "ElNylons",
+          "points": 40,
+          "rank": 3
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 29,
+          "rank": 4
+        },
+        {
+          "playerId": "eloyoff34",
+          "username": "eloyoff34",
+          "points": 26,
+          "rank": 5
+        },
+        {
+          "playerId": "outsourcer",
+          "username": "Outsourcer",
+          "points": 20,
+          "rank": 6
+        },
+        {
+          "playerId": "epaleepale",
+          "username": "epaleepale",
+          "points": 20,
+          "rank": 7
+        },
+        {
+          "playerId": "on1ba",
+          "username": "On1ba",
+          "points": 18,
+          "rank": 8
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 12,
+          "rank": 9
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 8,
+          "rank": 10
+        },
+        {
+          "playerId": "notcorn",
+          "username": "notcorn",
+          "points": 8,
+          "rank": 11
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 3,
+          "rank": 12
+        },
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 3,
+          "rank": 13
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
+          "points": 2,
+          "rank": 14
+        },
+        {
+          "playerId": "miguelgcortes",
+          "username": "miguelgcortes",
+          "points": 0,
+          "rank": 15
+        },
+        {
+          "playerId": "danzino21",
+          "username": "Danzino21",
+          "points": 0,
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "arena:ZJfg8yp3",
+      "lichessId": "ZJfg8yp3",
+      "type": "arena",
+      "name": "Lichess Liga 10C Team Battle",
+      "startAt": "2026-12-31T19:01:00.000Z",
+      "url": "https://lichess.org/tournament/ZJfg8yp3",
+      "results": [
+        {
+          "playerId": "derexorzist",
+          "username": "DerExorzist",
+          "points": 16,
+          "rank": 1
+        },
+        {
+          "playerId": "endicraft",
+          "username": "endicraft",
+          "points": 15,
+          "rank": 2
+        },
+        {
+          "playerId": "az1512",
+          "username": "AZ1512",
           "points": 0,
           "rank": 3
         }
