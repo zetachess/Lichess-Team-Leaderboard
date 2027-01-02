@@ -824716,6 +824716,94 @@
           "rank": 8
         }
       ]
+    },
+    {
+      "id": "arena:yI2dYomc",
+      "lichessId": "yI2dYomc",
+      "type": "arena",
+      "name": "LMAO Day 505 Team Battle",
+      "startAt": "2027-01-01T08:00:00.000Z",
+      "url": "https://lichess.org/tournament/yI2dYomc",
+      "results": [
+        {
+          "playerId": "kratos82",
+          "username": "kratos82",
+          "points": 63,
+          "rank": 1
+        },
+        {
+          "playerId": "rijik",
+          "username": "rijik",
+          "points": 44,
+          "rank": 2
+        },
+        {
+          "playerId": "alexsp66",
+          "username": "Alexsp66",
+          "points": 30,
+          "rank": 3
+        },
+        {
+          "playerId": "melojadelospobos",
+          "username": "Melojadelospobos",
+          "points": 29,
+          "rank": 4
+        },
+        {
+          "playerId": "thorpon66",
+          "username": "Thorpon66",
+          "points": 20,
+          "rank": 5
+        },
+        {
+          "playerId": "altpatzer",
+          "username": "Altpatzer",
+          "points": 16,
+          "rank": 6
+        },
+        {
+          "playerId": "sutucale",
+          "username": "sutucale",
+          "points": 12,
+          "rank": 7
+        },
+        {
+          "playerId": "allesgehtzubruch",
+          "username": "allesgehtzubruch",
+          "points": 8,
+          "rank": 8
+        },
+        {
+          "playerId": "dolmax",
+          "username": "dolmax",
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "playerId": "chuecon-gaylovesmoya",
+          "username": "Chuecon-gaylovesmoya",
+          "points": 2,
+          "rank": 10
+        },
+        {
+          "playerId": "zodiac5",
+          "username": "zodiac5",
+          "points": 2,
+          "rank": 11
+        },
+        {
+          "playerId": "iamnoob4",
+          "username": "IamNoob4",
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "playerId": "ghukas2010",
+          "username": "Ghukas2010",
+          "points": 0,
+          "rank": 13
+        }
+      ]
     }
   ],
   "unavailableTournamentIds": [
